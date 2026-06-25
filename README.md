@@ -8,6 +8,6 @@ A simple project to practice GitHub workflow with Claude Code.
 2. Make changes
 3. Open a pull request
 
-## Lisence
+## License
 
 MIT
